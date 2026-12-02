@@ -19,7 +19,7 @@ export type Database = {
           area_slug: string
           content: string
           created_at: string
-          faq: Json
+          faq: NonNullable<Json>
           id: string
           published: boolean
           seo_description: string | null
@@ -30,11 +30,12 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           area_slug: string
           content?: string
           created_at?: string
-          faq?: Json
+          faq?: NonNullable<Json>
           id?: string
           published?: boolean
           seo_description?: string | null
@@ -49,7 +50,7 @@ export type Database = {
           area_slug?: string
           content?: string
           created_at?: string
-          faq?: Json
+          faq?: NonNullable<Json>
           id?: string
           published?: boolean
           seo_description?: string | null
@@ -72,7 +73,7 @@ export type Database = {
           cover_image_url: string | null
           created_at: string
           excerpt: string | null
-          faq: Json
+          faq: NonNullable<Json>
           id: string
           is_featured: boolean
           og_image_url: string | null
@@ -85,6 +86,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           area_slug?: string | null
           author?: string | null
@@ -94,7 +96,7 @@ export type Database = {
           cover_image_url?: string | null
           created_at?: string
           excerpt?: string | null
-          faq?: Json
+          faq?: NonNullable<Json>
           id?: string
           is_featured?: boolean
           og_image_url?: string | null
@@ -116,7 +118,7 @@ export type Database = {
           cover_image_url?: string | null
           created_at?: string
           excerpt?: string | null
-          faq?: Json
+          faq?: NonNullable<Json>
           id?: string
           is_featured?: boolean
           og_image_url?: string | null
@@ -138,6 +140,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
