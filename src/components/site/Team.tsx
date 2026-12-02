@@ -5,6 +5,7 @@ import marcioAsset from "@/assets/marcio.png.asset.json";
 import higorAsset from "@/assets/higor.png.asset.json";
 import joaoAsset from "@/assets/joao.png.asset.json";
 import renataAsset from "@/assets/renata.png.asset.json";
+import danielleAsset from "@/assets/danielle-cristina-mateus-pereira.webp.asset.json";
 
 const team = [
   { slug: "denison-henrique-leandro", name: "Dr. Denison Leandro", role: "Sócio Fundador", email: "denison@dhleandro.adv.br", photo: denisonAsset.url },
@@ -12,7 +13,7 @@ const team = [
   { slug: "higor-henrique-leandro", name: "Dr. Higor Henrique Leandro", role: "Advogado", email: "higor@dhleandro.adv.br", photo: higorAsset.url },
   { slug: "joao-tadeu-leandro", name: "Dr. João Tadeu Leandro", role: "Advogado", email: "joao@dhleandro.adv.br", photo: joaoAsset.url },
   { slug: "renata-henrique-leandro", name: "Dra. Renata Henrique Leandro", role: "Advogada", email: "renata@dhleandro.adv.br", photo: renataAsset.url },
-  { slug: "danielle-cristina-mateus-pereira", name: "Dra. Danielle Cristina Mateus Pereira", role: "Advogada", email: "danielle@dhleandro.adv.br", photo: null },
+  { slug: "danielle-cristina-mateus-pereira", name: "Dra. Danielle Cristina Mateus Pereira", role: "Advogada", email: "danielle@dhleandro.adv.br", photo: danielleAsset.url },
 ] as const;
 
 

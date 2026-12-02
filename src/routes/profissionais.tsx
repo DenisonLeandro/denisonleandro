@@ -11,6 +11,7 @@ import higorAsset from "@/assets/higor.png.asset.json";
 import joaoAsset from "@/assets/joao.png.asset.json";
 import renataAsset from "@/assets/renata.png.asset.json";
 import mariaAsset from "@/assets/maria.png.asset.json";
+import danielleAsset from "@/assets/danielle-cristina-mateus-pereira.webp.asset.json";
 
 export const Route = createFileRoute("/profissionais")({
   head: () =>
@@ -41,7 +42,7 @@ const lawyers = [
   { slug: "higor-henrique-leandro", name: "Dr. Higor Henrique Leandro", role: "Advogado", email: "higor@denisonleandro.adv.br", photo: higorAsset.url },
   { slug: "joao-tadeu-leandro", name: "Dr. João Tadeu Leandro", role: "Advogado", email: "joao@denisonleandro.adv.br", photo: joaoAsset.url },
   { slug: "renata-henrique-leandro", name: "Dra. Renata Henrique Leandro", role: "Advogada", email: "renata@denisonleandro.adv.br", photo: renataAsset.url },
-  { slug: "danielle-cristina-mateus-pereira", name: "Dra. Danielle Cristina Mateus Pereira", role: "Advogada", email: "danielle@denisonleandro.adv.br", photo: null },
+  { slug: "danielle-cristina-mateus-pereira", name: "Dra. Danielle Cristina Mateus Pereira", role: "Advogada", email: "danielle@denisonleandro.adv.br", photo: danielleAsset.url },
 ];
 
 const admin = [

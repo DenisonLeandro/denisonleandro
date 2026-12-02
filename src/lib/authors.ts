@@ -3,6 +3,7 @@ import higor from "@/assets/higor.png.asset.json";
 import joao from "@/assets/joao.png.asset.json";
 import marcio from "@/assets/marcio.png.asset.json";
 import renata from "@/assets/renata.png.asset.json";
+import danielle from "@/assets/danielle-cristina-mateus-pereira.webp.asset.json";
 
 export interface Author { slug: string; name: string; oab: string; photo: string | null; specialty: string }
 
@@ -12,7 +13,7 @@ export const AUTHORS: Author[] = [
   { slug: "joao-tadeu-leandro", name: "Dr. João Tadeu Leandro", oab: "OAB/PR 67.404", photo: joao.url, specialty: "Advogado com ênfase no Direito do Trabalho." },
   { slug: "marcio-barbosa-da-silva", name: "Dr. Márcio Barbosa da Silva", oab: "OAB/PR 52.894", photo: marcio.url, specialty: "Advogado especialista em Direito do Trabalho e Previdenciário." },
   { slug: "renata-henrique-leandro", name: "Dra. Renata Henrique Leandro", oab: "OAB/PR 77.170", photo: renata.url, specialty: "Advogada pós-graduada em Mediação, Conciliação e Arbitragem." },
-  { slug: "danielle-cristina-mateus-pereira", name: "Dra. Danielle Cristina Mateus Pereira", oab: "OAB/PR 57.927", photo: null, specialty: "Advogada com ênfase no Direito do Trabalho." },
+  { slug: "danielle-cristina-mateus-pereira", name: "Dra. Danielle Cristina Mateus Pereira", oab: "OAB/PR 57.927", photo: danielle.url, specialty: "Advogada com ênfase no Direito do Trabalho." },
 ];
 
 export const getAuthor = (slug?: string | null) => AUTHORS.find((a) => a.slug === slug) ?? AUTHORS[0];
