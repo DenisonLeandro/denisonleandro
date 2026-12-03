@@ -5,7 +5,7 @@ import { Footer } from "@/components/site/Footer";
 import { CtaBanner } from "@/components/site/CtaBanner";
 import { PageHeader } from "@/components/site/PageHeader";
 import { buildHead, personId, SITE_URL } from "@/lib/seo";
-import denisonAsset from "@/assets/denison.png.asset.json";
+import denisonAsset from "@/assets/denison-nova-card.webp.asset.json";
 import marcioAsset from "@/assets/marcio.png.asset.json";
 import higorAsset from "@/assets/higor.png.asset.json";
 import joaoAsset from "@/assets/joao.png.asset.json";

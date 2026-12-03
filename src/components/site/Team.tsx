@@ -1,6 +1,6 @@
 import { Mail } from "lucide-react";
 import { Link } from "@tanstack/react-router";
-import denisonAsset from "@/assets/denison.png.asset.json";
+import denisonAsset from "@/assets/denison-nova-card.webp.asset.json";
 import marcioAsset from "@/assets/marcio.png.asset.json";
 import higorAsset from "@/assets/higor.png.asset.json";
 import joaoAsset from "@/assets/joao.png.asset.json";
